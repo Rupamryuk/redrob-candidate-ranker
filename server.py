@@ -51,5 +51,5 @@ def download_csv():
 
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))
-    print(f"🚀 Starting India Runs Custom Backend Server on http://localhost:{port}")
+    print(f"Starting India Runs Custom Backend Server on http://localhost:{port}")
     app.run(host='0.0.0.0', port=port, debug=False, use_reloader=False)
