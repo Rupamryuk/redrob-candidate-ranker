@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0065195,1,1.0,Strong fit: Search Engineer with 5.1 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0099806,2,0.9139480854771411,Strong fit: AI Engineer with 4.6 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0064326,3,0.9047499433916448,Strong fit: Search Engineer with 7.6 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0084819,4,0.889048201400296,Strong fit: Search Engineer with 4.5 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0092706,5,0.8819701033962826,Strong fit: AI Research Engineer with 5.8 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0035879,6,0.8773252975707538,Strong fit: AI Research Engineer with 4.5 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0019480,7,0.8736279540982352,Strong fit: NLP Engineer with 2.8 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0008295,8,0.8669973829926194,Strong fit: AI Research Engineer with 6.5 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0076163,9,0.8523333589068985,Strong fit: NLP Engineer with 6.9 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0023587,10,0.8224300140313513,Strong fit: ML Engineer with 3.2 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0039754,11,0.8163139511525204,Strong fit: Senior Applied Scientist with 16.2 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0053591,12,0.8161249853771022,Strong fit: AI Engineer with 5.3 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0040887,13,0.7877972289082147,Strong fit: Machine Learning Engineer with 4.7 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0088025,14,0.7655704697517076,Strong fit: Staff Machine Learning Engineer with 8.6 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0044883,15,0.7635952716826158,Strong fit: AI Engineer with 6.3 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0011643,16,0.7612419053939219,Strong fit: AI Research Engineer with 4.2 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0073007,17,0.7574928280855295,Strong fit: AI Specialist with 5.8 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0068932,18,0.7516575113059699,Strong fit: ML Engineer with 5.2 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0000031,19,0.7491261496581662,Strong fit: Recommendation Systems Engineer with 6.0 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0011687,20,0.74617476855228,Strong fit: Senior NLP Engineer with 7.8 years of experience. Shows production ML engineering experience matching our needs. Excellent platform engagement and high recruiter response rate.
+CAND_0055992,21,0.7411073499154142,"Solid AI Engineer (16.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0050876,22,0.7397526658057771,"Solid Applied ML Engineer (6.0 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0061339,23,0.7288771821438566,"Solid Search Engineer (4.2 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0086893,24,0.7278330362573454,"Solid ML Engineer (3.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0065786,25,0.714517668537715,"Solid AI Specialist (4.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0047521,26,0.7135071611646746,"Solid Junior ML Engineer (4.4 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0080534,27,0.7121022720576292,"Solid ML Engineer (3.8 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0046132,28,0.7050048920896217,"Solid AI Research Engineer (4.3 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0042506,29,0.7032018368567214,"Solid Search Engineer (4.2 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0033179,30,0.7013008258170697,"Solid AI Research Engineer (6.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0031752,31,0.7011522821437425,"Solid ML Engineer (5.0 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0061265,32,0.70090891552937,"Solid Recommendation Systems Engineer (6.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0002025,33,0.6993636661240019,"Solid Senior AI Engineer (5.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0077337,34,0.6973830319283191,"Solid Staff Machine Learning Engineer (7.0 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0036437,35,0.6941279300448621,"Solid Search Engineer (4.8 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0046525,36,0.6939089628481738,"Solid Senior Machine Learning Engineer (6.1 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0020708,37,0.6862162500158713,"Solid Search Engineer (4.2 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0051615,38,0.6860660993473237,"Solid Search Engineer (4.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0054546,39,0.6828845985924558,"Solid AI Research Engineer (4.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0093912,40,0.6781738574859119,"Solid Senior Data Scientist (5.3 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0091534,41,0.6738238760886706,"Solid AI Engineer (16.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0052744,42,0.6728844061707447,"Solid Senior Software Engineer (ML) (4.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0014440,43,0.6721554306416806,"Solid Recommendation Systems Engineer (6.4 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0014909,44,0.6637935659449203,"Solid Computer Vision Engineer (4.8 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0096209,45,0.6627038723681724,"Solid ML Engineer (4.2 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0074225,46,0.6564129843704767,"Solid Machine Learning Engineer (4.3 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0070525,47,0.6554448853363861,"Solid Senior Software Engineer (ML) (5.4 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0036184,48,0.6532467294592453,"Solid Recommendation Systems Engineer (6.0 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0044222,49,0.6450651251285383,"Solid AI Engineer (7.7 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0015065,50,0.6382363432157634,"Solid AI Research Engineer (3.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0099965,51,0.6341316076026936,"Solid Junior ML Engineer (4.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0073883,52,0.6261189890589467,"Solid AI Specialist (5.3 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0079387,53,0.6246281430208099,"Solid AI Engineer (6.9 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0098454,54,0.621172154862879,"Solid AI Specialist (6.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0068040,55,0.6159074135038382,"Solid AI Specialist (4.1 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0043860,56,0.6120427026717924,"Solid Junior ML Engineer (6.1 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0018722,57,0.6092611649885947,"Solid Recommendation Systems Engineer (6.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0094165,58,0.6001066167843863,"Solid AI Research Engineer (5.8 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0043829,59,0.5943942438782404,"Solid AI Research Engineer (4.8 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0061655,60,0.5934747129467057,"Solid Machine Learning Engineer (4.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0052682,61,0.5918074410602174,"Solid NLP Engineer (6.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0021410,62,0.5916554905878015,"Solid Junior ML Engineer (4.0 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0085335,63,0.5900966292656704,"Solid ML Engineer (3.1 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0004402,64,0.5833017823343941,"Solid AI Research Engineer (6.0 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0095619,65,0.5829372594487879,"Solid NLP Engineer (15.6 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0029367,66,0.5801448459948034,"Solid Senior Data Scientist (5.7 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0030031,67,0.5790865944079253,"Solid AI Engineer (5.7 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0054318,68,0.577749293086112,"Solid AI Research Engineer (3.5 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0049538,69,0.5777489664986022,"Solid Applied ML Engineer (5.8 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0017918,70,0.5760468691272789,"Solid ML Engineer (3.2 YoE) with relevant retrieval/ML background, but lacks the deep end-to-end production experience of top candidates."
+CAND_0009691,71,0.5755070244811518,Included as a baseline fit. Shows some NLP/ML exposure but 6.2 years of experience and current profile strength lag behind top contenders.
+CAND_0052328,72,0.5745959825164342,Included as a baseline fit. Shows some NLP/ML exposure but 6.5 years of experience and current profile strength lag behind top contenders.
+CAND_0062247,73,0.573914222791192,Included as a baseline fit. Shows some NLP/ML exposure but 7.3 years of experience and current profile strength lag behind top contenders.
+CAND_0007596,74,0.5733200564521915,Included as a baseline fit. Shows some NLP/ML exposure but 4.4 years of experience and current profile strength lag behind top contenders.
+CAND_0018499,75,0.5681455252466968,Included as a baseline fit. Shows some NLP/ML exposure but 7.2 years of experience and current profile strength lag behind top contenders.
+CAND_0055960,76,0.5676071850356605,Included as a baseline fit. Shows some NLP/ML exposure but 4.9 years of experience and current profile strength lag behind top contenders.
+CAND_0076995,77,0.567499166903954,Included as a baseline fit. Shows some NLP/ML exposure but 4.4 years of experience and current profile strength lag behind top contenders.
+CAND_0069905,78,0.5667525494935756,Included as a baseline fit. Shows some NLP/ML exposure but 6.6 years of experience and current profile strength lag behind top contenders.
+CAND_0030784,79,0.5636877391923191,Included as a baseline fit. Shows some NLP/ML exposure but 4.4 years of experience and current profile strength lag behind top contenders.
+CAND_0028527,80,0.5602248338867545,Included as a baseline fit. Shows some NLP/ML exposure but 5.4 years of experience and current profile strength lag behind top contenders.
+CAND_0016267,81,0.5566691309004194,Included as a baseline fit. Shows some NLP/ML exposure but 3.6 years of experience and current profile strength lag behind top contenders.
+CAND_0079064,82,0.5560447339462902,Included as a baseline fit. Shows some NLP/ML exposure but 5.2 years of experience and current profile strength lag behind top contenders.
+CAND_0081852,83,0.5552938896954828,Included as a baseline fit. Shows some NLP/ML exposure but 5.9 years of experience and current profile strength lag behind top contenders.
+CAND_0043381,84,0.5515493505354381,Included as a baseline fit. Shows some NLP/ML exposure but 3.6 years of experience and current profile strength lag behind top contenders.
+CAND_0096142,85,0.5482771454037176,Included as a baseline fit. Shows some NLP/ML exposure but 5.0 years of experience and current profile strength lag behind top contenders.
+CAND_0074735,86,0.544158595611677,Included as a baseline fit. Shows some NLP/ML exposure but 5.5 years of experience and current profile strength lag behind top contenders.
+CAND_0080344,87,0.5406185027608016,Included as a baseline fit. Shows some NLP/ML exposure but 4.9 years of experience and current profile strength lag behind top contenders.
+CAND_0095207,88,0.5389125026082813,Included as a baseline fit. Shows some NLP/ML exposure but 4.0 years of experience and current profile strength lag behind top contenders.
+CAND_0079550,89,0.5380023614798621,Included as a baseline fit. Shows some NLP/ML exposure but 3.9 years of experience and current profile strength lag behind top contenders.
+CAND_0024147,90,0.5352008206140063,Included as a baseline fit. Shows some NLP/ML exposure but 5.9 years of experience and current profile strength lag behind top contenders.
+CAND_0098846,91,0.5291426495758533,"Despite containing matching keywords, this AI Engineer profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0071974,92,0.5216256564329795,"Despite containing matching keywords, this Senior AI Engineer profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0043637,93,0.5188564474007807,"Despite containing matching keywords, this Junior ML Engineer profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0050454,94,0.5176494233864154,"Despite containing matching keywords, this AI Engineer profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0013536,95,0.5172855230067224,"Despite containing matching keywords, this Applied ML Engineer profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0024878,96,0.5137219592755885,"Despite containing matching keywords, this AI Specialist profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0024549,97,0.5041839577622907,"Despite containing matching keywords, this AI Specialist profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0093401,98,0.5022344602944402,"Despite containing matching keywords, this AI Specialist profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0010603,99,0.5004716134692121,"Despite containing matching keywords, this ML Engineer profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."
+CAND_0077498,100,0.5,"Despite containing matching keywords, this Senior Software Engineer (ML) profile exhibits significant behavioral or timeline inconsistencies (e.g. inactive status or mismatched experience) rendering them a poor fit."

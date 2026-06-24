@@ -1,0 +1,19 @@
+# Massive dataset files
+candidates.jsonl
+candidates.jsonl.gz
+candidates.faiss
+metadata.parquet
+submission.csv
+
+# Python cache & virtual environment
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS/IDE specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

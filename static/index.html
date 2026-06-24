@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Runs - Candidate Ranker Sandbox</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Background Container -->
+    <div id="particles-js"></div>
+
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <div class="logo-anim">
+                    <svg viewBox="0 0 64 64" width="100" height="100" class="ai-logo">
+                        <!-- Outer ring -->
+                        <circle cx="32" cy="32" r="28" fill="none" stroke="#66fcf1" stroke-width="2" opacity="0.3" class="ring ring-outer"/>
+                        <!-- Middle ring -->
+                        <circle cx="32" cy="32" r="20" fill="none" stroke="#45a29e" stroke-width="1.5" opacity="0.5" class="ring ring-mid"/>
+                        <!-- Core glow -->
+                        <circle cx="32" cy="32" r="8" fill="#66fcf1" opacity="0.9" class="core"/>
+                        <!-- Neural nodes -->
+                        <circle cx="32" cy="8" r="3" fill="#45a29e" class="node n1"/>
+                        <circle cx="52" cy="20" r="3" fill="#667eea" class="node n2"/>
+                        <circle cx="52" cy="44" r="3" fill="#764ba2" class="node n3"/>
+                        <circle cx="32" cy="56" r="3" fill="#45a29e" class="node n4"/>
+                        <circle cx="12" cy="44" r="3" fill="#667eea" class="node n5"/>
+                        <circle cx="12" cy="20" r="3" fill="#764ba2" class="node n6"/>
+                        <!-- Neural links -->
+                        <line x1="32" y1="8" x2="32" y2="24" stroke="#66fcf1" stroke-width="1" opacity="0.4" class="link"/>
+                        <line x1="52" y1="20" x2="40" y2="28" stroke="#667eea" stroke-width="1" opacity="0.4" class="link"/>
+                        <line x1="52" y1="44" x2="40" y2="36" stroke="#764ba2" stroke-width="1" opacity="0.4" class="link"/>
+                        <line x1="32" y1="56" x2="32" y2="40" stroke="#45a29e" stroke-width="1" opacity="0.4" class="link"/>
+                        <line x1="12" y1="44" x2="24" y2="36" stroke="#667eea" stroke-width="1" opacity="0.4" class="link"/>
+                        <line x1="12" y1="20" x2="24" y2="28" stroke="#764ba2" stroke-width="1" opacity="0.4" class="link"/>
+                    </svg>
+                </div>
+                <img src="redrob.png" alt="India Runs Hackathon" class="header-logo">
+            </div>
+            <h2>Data & AI Track Sandbox</h2>
+            <p>Welcome to the interactive sandbox. This demonstrates the candidate ranking pipeline. Due to hosting constraints, this sandbox works on a pre-computed subset of the candidates.</p>
+        </header>
+
+        <div class="glass-panel">
+            <label for="jd-input">Job Description</label>
+            <textarea id="jd-input" readonly>Senior AI Engineer Founding Team. Deep technical depth in modern ML systems embeddings, retrieval, ranking, LLMs, fine-tuning. Production experience with embeddings-based retrieval systems (sentence-transformers, OpenAI embeddings).</textarea>
+        </div>
+
+        <div class="action-bar">
+            <button id="rank-btn" class="primary-btn">
+                <span class="btn-text">Rank Candidates</span>
+                <div class="loader" id="loader" style="display: none;">
+                  <div class="inner one"></div>
+                  <div class="inner two"></div>
+                  <div class="inner three"></div>
+                </div>
+            </button>
+            <a href="/api/download" id="download-btn" class="secondary-btn" style="display: none;">
+                Download Submission CSV
+            </a>
+        </div>
+
+        <div id="status-message" class="status-message hidden"></div>
+
+        <div id="results-container" class="glass-panel hidden">
+            <h3>Top 100 Candidates</h3>
+            <div class="table-responsive">
+                <table id="results-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Candidate ID</th>
+                            <th>Score</th>
+                            <th>Reasoning</th>
+                        </tr>
+                    </thead>
+                    <tbody id="results-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
